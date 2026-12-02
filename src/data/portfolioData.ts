@@ -313,6 +313,23 @@ export const FDP_WORKSHOPS: FdpWorkshopItem[] = [
     skills: ['AI in Agriculture', 'Flood Management Systems', 'Maithili NLP Localization', 'AICTE ATAL'],
     certificateUrl: '/assets/aistudio/certificate_9efb442c.pdf',
   },
+  {
+    id: 'fdp-4',
+    title: 'AICTE-ATAL Academy FDP on "Practical Quantum Computing with Qiskit: From Fundamentals to Real Quantum Circuit Execution"',
+    organizer: 'All India Council for Technical Education (AICTE), New Delhi',
+    collaboration: 'Siddharth Institute of Engineering & Technology & ATAL Academy',
+    sponsorOrPartner: 'AICTE Training and Learning (ATAL) Academy · Skill India Initiative',
+    type: 'Faculty Development Programme (FDP)',
+    dates: 'November 23, 2026 to November 28, 2026',
+    year: 2026,
+    duration: '6 Days Certified Intensive FDP',
+    role: 'PG Scholar (Teaching Assistant), Sandip University',
+    certificateId: 'ATAL/2026/1794009831',
+    venue: 'Siddharth Institute of Engineering & Technology',
+    description: 'Completed the 6-day AICTE Training and Learning (ATAL) Academy Faculty Development Program covering foundational quantum computing architectures, Qiskit SDK programming, and hands-on execution of real quantum circuits.',
+    skills: ['Quantum Computing', 'Qiskit', 'Quantum Circuit Execution', 'AICTE ATAL'],
+    certificateUrl: '/assets/aistudio/certificate_e4cb95c1.pdf',
+  },
 ];
 
 export const CONFERENCES: ConferenceItem[] = [
