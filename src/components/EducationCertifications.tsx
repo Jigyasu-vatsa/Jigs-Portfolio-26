@@ -30,7 +30,7 @@ export const EducationCertifications: React.FC = () => {
   } | null>(null);
 
   return (
-    <section id="education" className="py-16 scroll-mt-20 border-t border-slate-800/80">
+    <section id="education" className="py-16 scroll-mt-20 border-t border-slate-200 dark:border-slate-800/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">

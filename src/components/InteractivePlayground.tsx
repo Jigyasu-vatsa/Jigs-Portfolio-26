@@ -183,7 +183,7 @@ export const InteractivePlayground: React.FC = () => {
   const currentPub = attachedPublications[activeDraggableIndex];
 
   return (
-    <section id="interactive" className="py-16 scroll-mt-20 border-t border-slate-800/80">
+    <section id="interactive" className="py-16 scroll-mt-20 border-t border-slate-200 dark:border-slate-800/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
@@ -213,7 +213,7 @@ export const InteractivePlayground: React.FC = () => {
             </button>
 
             {downloadDropdownOpen && (
-              <div className="absolute right-0 mt-2 w-80 bg-slate-900 border border-slate-750 rounded-2xl shadow-2xl overflow-hidden z-30 p-2 text-xs space-y-1 animate-fadeIn max-h-96 overflow-y-auto">
+              <div className="absolute right-0 mt-2 w-80 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl overflow-hidden z-30 p-2 text-xs space-y-1 animate-fadeIn max-h-96 overflow-y-auto">
                 <div className="px-3 py-1.5 text-[10px] font-mono text-slate-500 uppercase tracking-wider">
                   Official Papers, Credentials & Book
                 </div>
@@ -224,10 +224,10 @@ export const InteractivePlayground: React.FC = () => {
                     target="_blank"
                     rel="noreferrer"
                     onClick={() => setDownloadDropdownOpen(false)}
-                    className="flex items-center justify-between p-2.5 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors"
+                    className="flex items-center justify-between p-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-slate-950 dark:hover:text-white transition-colors"
                   >
                     <span className="line-clamp-1">{opt.label}</span>
-                    <span className="font-mono text-[10px] bg-slate-950 text-cyan-400 px-1.5 py-0.5 rounded border border-slate-800 shrink-0 ml-2">
+                    <span className="font-mono text-[10px] bg-slate-100 dark:bg-slate-950 text-cyan-700 dark:text-cyan-400 px-1.5 py-0.5 rounded border border-slate-200 dark:border-slate-800 shrink-0 ml-2">
                       {opt.ext}
                     </span>
                   </a>
@@ -267,7 +267,7 @@ export const InteractivePlayground: React.FC = () => {
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-2">
-                    <span className="text-[11px] font-mono uppercase tracking-wider font-bold bg-black/30 px-2.5 py-1 rounded-md backdrop-blur-sm">
+                    <span className="text-[11px] font-mono uppercase tracking-wider font-bold bg-black/35 text-white px-2.5 py-1 rounded-md backdrop-blur-sm">
                       {currentPub.badge}
                     </span>
                     <span className="text-xs font-mono text-white/90 font-bold">

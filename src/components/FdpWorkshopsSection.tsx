@@ -25,7 +25,7 @@ export const FdpWorkshopsSection: React.FC<FdpWorkshopsSectionProps> = ({ items 
   } | null>(null);
 
   return (
-    <section id="fdp" className="py-16 scroll-mt-20 border-t border-slate-800/80">
+    <section id="fdp" className="py-16 scroll-mt-20 border-t border-slate-200 dark:border-slate-800/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
@@ -142,32 +142,33 @@ export const FdpWorkshopsSection: React.FC<FdpWorkshopsSectionProps> = ({ items 
         <div
           role="dialog"
           aria-modal="true"
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md animate-fadeIn"
+          className="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-fadeIn"
           onClick={() => setSelectedCertificate(null)}
         >
           <div
-            className="w-full max-w-4xl bg-slate-900 border border-slate-700 rounded-2xl shadow-2xl overflow-hidden p-6 text-slate-100 relative"
+            className="w-full max-w-4xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl overflow-hidden p-6 text-slate-900 dark:text-slate-100 relative"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center justify-between pb-4 border-b border-slate-800">
-              <h3 className="text-base font-bold text-white line-clamp-1">
+            <div className="flex items-center justify-between pb-4 border-b border-slate-200 dark:border-slate-800">
+              <h3 className="text-base font-bold text-slate-900 dark:text-white line-clamp-1">
                 {selectedCertificate.title} — Official Verification Document
               </h3>
               <button
+                type="button"
                 onClick={() => setSelectedCertificate(null)}
                 aria-label="Close Certificate modal"
-                className="p-1.5 text-slate-400 hover:text-white rounded-lg hover:bg-slate-800"
+                className="p-1.5 text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
 
-            <div className="my-4 max-h-[70vh] overflow-y-auto flex items-center justify-center bg-slate-950 rounded-xl p-2 border border-slate-800">
+            <div className="my-4 max-h-[70vh] overflow-y-auto flex items-center justify-center bg-slate-100 dark:bg-slate-950 rounded-xl p-2 border border-slate-200 dark:border-slate-800">
               {selectedCertificate.type === 'pdf' ? (
                 <iframe
                   src={selectedCertificate.url}
                   title="PDF Certificate"
-                  className="w-full h-[60vh] rounded-lg border-0"
+                  className="w-full h-[60vh] rounded-lg border-0 bg-white"
                 />
               ) : (
                 <img
@@ -179,7 +180,7 @@ export const FdpWorkshopsSection: React.FC<FdpWorkshopsSectionProps> = ({ items 
               )}
             </div>
 
-            <div className="flex items-center justify-between text-xs text-slate-400 pt-2 border-t border-slate-800 font-mono">
+            <div className="flex items-center justify-between text-xs text-slate-600 dark:text-slate-400 pt-2 border-t border-slate-200 dark:border-slate-800 font-mono">
               <span>Authentic scanned document from user records</span>
               <a
                 href={selectedCertificate.url}

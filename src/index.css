@@ -108,9 +108,18 @@ html:not(.dark) .text-slate-400 {
 
 /* Borders and dividers */
 html:not(.dark) .border-slate-800,
+html:not(.dark) .border-slate-800\/90,
+html:not(.dark) .border-slate-800\/80,
+html:not(.dark) .border-slate-800\/70,
+html:not(.dark) .border-slate-800\/60,
+html:not(.dark) .border-slate-700,
+html:not(.dark) .border-slate-700\/80,
+html:not(.dark) .border-slate-700\/60,
 html:not(.dark) .border-slate-750,
 html:not(.dark) .border-slate-850,
-html:not(.dark) .border-slate-900 {
+html:not(.dark) .border-slate-900,
+html:not(.dark) .border-slate-900\/80,
+html:not(.dark) .border-slate-900\/60 {
   border-color: #e2e8f0 !important;
 }
 
@@ -353,23 +362,43 @@ html:not(.dark) .preserve-dark.bg-gradient-to-r {
   animation: fadeIn 0.45s ease-out both;
 }
 
-/* Also ensure vibrant gradient publication cards maintain white text in light mode */
+/* Also ensure vibrant gradient publication cards and solid saturated buttons maintain white text in light mode */
 .preserve-card-text,
 .preserve-card-text * {
   color-scheme: dark;
 }
 
+html:not(.dark) .bg-blue-600.text-white,
+html:not(.dark) .bg-blue-700.text-white,
+html:not(.dark) .bg-emerald-600.text-white,
+html:not(.dark) .bg-cyan-600.text-white,
+html:not(.dark) .bg-purple-600.text-white,
+html:not(.dark) .bg-indigo-600.text-white,
+html:not(.dark) .bg-rose-600.text-white,
+html:not(.dark) .preserve-card-text.text-white,
 html:not(.dark) .preserve-card-text h4,
 html:not(.dark) .preserve-card-text .text-white {
   color: #ffffff !important;
 }
 
 html:not(.dark) .preserve-card-text .text-white\/90 {
-  color: rgba(255, 255, 255, 0.9) !important;
+  color: rgba(255, 255, 255, 0.92) !important;
 }
 
 html:not(.dark) .preserve-card-text .text-white\/80 {
-  color: rgba(255, 255, 255, 0.8) !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+html:not(.dark) .preserve-card-text .text-emerald-300 {
+  color: #6ee7b7 !important;
+}
+
+html:not(.dark) .preserve-card-text .text-cyan-300 {
+  color: #67e8f9 !important;
+}
+
+html:not(.dark) .preserve-card-text .text-cyan-200 {
+  color: #a5f3fc !important;
 }
 
 /* Form inputs in light mode */
