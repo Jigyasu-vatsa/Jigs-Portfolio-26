@@ -802,13 +802,16 @@ Official Corporate Portal: https://jigsy.in`;
       q.includes('c-dac') ||
       q.includes('vaani') ||
       q.includes('atal') ||
+      q.includes('qiskit') ||
+      q.includes('quantum computing') ||
       q.includes('certificate') ||
       q.includes('certification')
     ) {
       return `Jigyasu has participated in and organized high-impact Faculty Development Programs:
 1. Ardent Computech 6-day FDP on "Cyber Security Fundamentals for Educators" (Cert ID: ARDENT/194640).
 2. Electronics & ICT Academy C-DAC Patna 5-day FDP on "Cyber Security & Digital Excellence: From Awareness to Resilience" (Cert ID: C-DAC(P)/E&ICT/FDP/26/235).
-3. AICTE-VAANI 2-day Workshop on "AI & Smart Information Systems in Regional Language (Maithili)" at Patna Sahib Technical Campus (ATAL ID: ATAL/2026/1790086518).`;
+3. AICTE-VAANI 2-day Workshop on "AI & Smart Information Systems in Regional Language (Maithili)" at Patna Sahib Technical Campus (ATAL ID: ATAL/2026/1790086518).
+4. AICTE-ATAL Academy 6-day FDP on "Practical Quantum Computing with Qiskit: From Fundamentals to Real Quantum Circuit Execution" at Siddharth Institute of Engineering & Technology (Nov 23–28, 2026; Cert ID: ATAL/2026/1794009831).`;
     }
 
     // 18. Projects

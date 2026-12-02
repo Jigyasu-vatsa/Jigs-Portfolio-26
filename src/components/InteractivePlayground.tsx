@@ -177,6 +177,7 @@ export const InteractivePlayground: React.FC = () => {
     { label: 'GTISD-2026 Presentation Certificate', url: '/assets/aistudio/GTISD_Certificate_5305ebbb.jpeg', ext: 'JPEG' },
     { label: 'Ardent Cyber Security FDP Certificate', url: '/assets/aistudio/FDP_JIGYASU_0248fc13.pdf', ext: 'PDF' },
     { label: 'AICTE-VAANI Workshop Certificate', url: '/assets/aistudio/certificate_9efb442c.pdf', ext: 'PDF' },
+    { label: 'AICTE-ATAL Quantum Computing with Qiskit FDP Certificate', url: '/assets/aistudio/certificate_e4cb95c1.pdf', ext: 'PDF' },
   ];
 
   const currentPub = attachedPublications[activeDraggableIndex];

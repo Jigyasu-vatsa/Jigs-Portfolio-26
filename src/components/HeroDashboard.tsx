@@ -1,5 +1,5 @@
 import React from 'react';
-import { PERSONAL_INFO } from '../data/portfolioData';
+import { PERSONAL_INFO, FDP_WORKSHOPS } from '../data/portfolioData';
 import { ResearchMetrics } from '../utils/researchUtils';
 import {
   FileText,
@@ -116,7 +116,7 @@ export const HeroDashboard: React.FC<HeroDashboardProps> = ({
                 className="px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-700 hover:text-slate-950 bg-slate-100 hover:bg-slate-200 border border-slate-200 dark:text-slate-200 dark:hover:text-white dark:bg-slate-900 dark:hover:bg-slate-850 dark:border-slate-750 rounded-xl transition-all flex items-center gap-2 shadow-sm"
               >
                 <Award className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-                <span>3 FDPs &amp; Workshops</span>
+                <span>{FDP_WORKSHOPS.length} FDPs &amp; Workshops</span>
               </button>
 
               <button
@@ -264,7 +264,7 @@ export const HeroDashboard: React.FC<HeroDashboardProps> = ({
             </div>
             <div>
               <div className="text-2xl font-bold font-mono text-slate-900 dark:text-white tabular-nums">
-                3
+                {FDP_WORKSHOPS.length}
               </div>
               <div className="text-xs text-slate-600 dark:text-slate-400">
                 FDPs &amp; Workshops

@@ -38,8 +38,8 @@ export const FdpWorkshopsSection: React.FC<FdpWorkshopsSectionProps> = ({ items 
               Faculty Development Programs (FDPs) & Workshops
             </h2>
             <p className="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl">
-              Completed certified educator programs with Ardent Computech, high-level AI presentations alongside C-DAC,
-              and AICTE-VAANI regional computational workshops.
+              Completed certified educator programs with Ardent Computech, Electronics &amp; ICT Academy (C-DAC Patna, MeitY),
+              AICTE-VAANI regional computational workshops, and AICTE-ATAL Academy Quantum Computing with Qiskit.
             </p>
           </div>
 
@@ -48,11 +48,12 @@ export const FdpWorkshopsSection: React.FC<FdpWorkshopsSectionProps> = ({ items 
           </div>
         </div>
 
-        {/* 3-Column FDP Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {/* 2-Column Balanced FDP Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {items.map((item) => (
             <div
               key={item.id}
+              data-testid={`fdp-card-${item.id}`}
               className="p-6 rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 transition-all flex flex-col justify-between group shadow-sm hover:shadow-cyan-500/5"
             >
               <div>
@@ -103,6 +104,8 @@ export const FdpWorkshopsSection: React.FC<FdpWorkshopsSectionProps> = ({ items 
               <div className="mt-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs">
                 {item.certificateUrl && (
                   <button
+                    type="button"
+                    aria-label={`View Official Certificate for ${item.title}`}
                     onClick={() =>
                       setSelectedCertificate({
                         title: item.title,
@@ -110,7 +113,7 @@ export const FdpWorkshopsSection: React.FC<FdpWorkshopsSectionProps> = ({ items 
                         type: item.certificateUrl!.endsWith('.pdf') ? 'pdf' : 'image',
                       })
                     }
-                    className="text-cyan-700 hover:text-cyan-800 dark:text-cyan-400 dark:hover:text-cyan-300 font-medium flex items-center gap-1 transition-colors"
+                    className="text-cyan-700 hover:text-cyan-800 dark:text-cyan-400 dark:hover:text-cyan-300 font-medium flex items-center gap-1 transition-colors cursor-pointer"
                   >
                     <FileText className="w-3.5 h-3.5" />
                     <span>View Official Certificate</span>
